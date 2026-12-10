@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172B3B">
+    <meta
+      name="description"
+      content="Home page for a personal portfolio. Personal introduction and portrait are placeholders."
+    >
+    <title>Home | Personal Portfolio</title>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/site.js" defer></script>
+  </head>
+  <body class="home-page" id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Portfolio home">
+        <span class="wordmark__mark" aria-hidden="true"></span>
+        <span class="wordmark__text">[YOUR NAME] <span> / PORTFOLIO</span></span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-haspopup="dialog"
+        aria-controls="site-menu"
+        data-menu-open
+      >
+        <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+    </header>
+
+    <dialog class="menu-dialog" id="site-menu" aria-labelledby="menu-heading">
+      <div class="menu-dialog__header">
+        <p class="eyebrow">Navigation / Portfolio</p>
+        <button class="icon-button" type="button" aria-label="Close navigation" data-menu-close>
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <h2 class="menu-dialog__title" id="menu-heading">Choose a direction</h2>
+      <nav class="menu-links" aria-label="Portfolio pages">
+        <a href="index.html">01 <span>Home</span></a>
+        <a href="about.html">02 <span>About</span></a>
+        <a href="projects.html">03 <span>Projects</span></a>
+      </nav>
+      <p class="menu-dialog__note">About and Projects are planned pages and are not available yet.</p>
+    </dialog>
+
+    <main id="main-content">
+      <section class="home-hero" aria-labelledby="home-title">
+        <div class="section-wrap home-hero__inner">
+          <div class="home-hero__copy">
+            <p class="eyebrow eyebrow--light">
+              <span class="eyebrow__rule"></span>
+              Home / Introduction
+            </p>
+            <h1 class="home-hero__title" id="home-title">Hello,<br>I'm <em>[Your Name]</em>.</h1>
+            <p class="home-hero__prompt">Your introduction / in your own words</p>
+            <p class="home-hero__description">
+              [Write a short introduction here. Share what you study or care about, and
+              what you would like visitors to know about you.]
+            </p>
+            <div class="home-hero__reference" aria-label="Decorative reference marker">
+              <span class="home-hero__reference-mark" aria-hidden="true"></span>
+              <span>Reference bearing</span>
+              <strong>315°</strong>
+              <span class="home-hero__reference-id">01 / HOME</span>
+            </div>
+          </div>
+
+          <figure class="home-portrait">
+            <span class="home-portrait__annotation">Profile / Frame 01</span>
+            <div class="home-portrait__frame">
+              <svg class="home-portrait__guides" viewBox="0 0 400 500" aria-hidden="true" focusable="false" role="presentation">
+                <path class="home-portrait__crop-marks" d="M28 66V28h38 M334 28h38v38 M28 434v38h38 M334 472h38v-38"></path>
+                <path class="home-portrait__datum-marks" d="M200 45v28 M186 59h28 M200 427v28 M186 441h28 M45 250h28 M327 250h28"></path>
+              </svg>
+              <div class="home-portrait__placeholder">
+                <svg class="home-portrait__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" role="presentation">
+                  <rect x="5" y="8" width="38" height="32" rx="1"></rect>
+                  <circle cx="17" cy="19" r="3"></circle>
+                  <path d="m8 35 12-11 8 7 5-5 7 7"></path>
+                </svg>
+                <span class="home-portrait__label">Your portrait photo</span>
+                <span class="home-portrait__ratio">Image area / 4:5</span>
+              </div>
+              <span class="home-portrait__corner-code" aria-hidden="true">01</span>
+            </div>
+            <figcaption>
+              <span>Portrait / Replace this placeholder with your photograph</span>
+              <span>4:5</span>
+            </figcaption>
+          </figure>
+
+          <span class="home-hero__datum" aria-hidden="true">NAV / 315°</span>
+        </div>
+      </section>
+
+      <section class="section section--pearl home-directions" aria-labelledby="directions-title">
+        <div class="section-wrap">
+          <div class="home-directions__heading">
+            <p class="eyebrow eyebrow--dark">Continue / 02</p>
+            <h2 id="directions-title">Explore the portfolio.</h2>
+            <p>Choose a direction to learn more.</p>
+          </div>
+
+          <nav class="home-pathways" aria-label="Explore portfolio pages">
+            <a class="home-pathway home-pathway--about" id="about-pathway" href="about.html">
+              <span class="home-pathway__meta">
+                <span class="home-pathway__index">01 / Background</span>
+                <span class="home-pathway__status">Page in progress</span>
+              </span>
+              <h3>About</h3>
+              <p>[A short preview of your background, qualifications, and activities.]</p>
+              <span class="home-pathway__action">
+                About page <span aria-hidden="true">↗</span>
+              </span>
+            </a>
+            <a class="home-pathway home-pathway--projects" id="projects-pathway" href="projects.html">
+              <span class="home-pathway__meta">
+                <span class="home-pathway__index">02 / Selected work</span>
+                <span class="home-pathway__status">Page in progress</span>
+              </span>
+              <h3>Projects</h3>
+              <p>[Add a brief invitation to explore your work and process.]</p>
+              <span class="home-pathway__action">
+                Projects page <span aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer home-footer">
+      <a class="wordmark wordmark--footer" href="index.html">
+        <span class="wordmark__mark" aria-hidden="true"></span>
+        <span class="wordmark__text">[YOUR NAME] <span> / PERSONAL PORTFOLIO</span></span>
+      </a>
+      <p>Home / Personal introduction</p>
+      <a
+        class="home-footer__repository"
+        href="https://github.com/AbbasBusa/SITE-1101-PersonalPortfolio"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View the portfolio source repository on GitHub"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation">
+          <path d="M7 5v14M7 12h8a3 3 0 0 0 3-3V5"></path>
+          <circle cx="7" cy="4" r="2"></circle>
+          <circle cx="7" cy="20" r="2"></circle>
+          <circle cx="18" cy="4" r="2"></circle>
+        </svg>
+        <span>GitHub repository</span>
+      </a>
+    </footer>
+  </body>
+</html>
