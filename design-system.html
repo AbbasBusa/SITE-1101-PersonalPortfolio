@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172B3B">
+    <meta
+      name="description"
+      content="A visual preview of the shared design system for a personal portfolio."
+    >
+    <title>Design System Preview</title>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/site.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Design system preview, top">
+        <span class="wordmark__mark" aria-hidden="true"></span>
+        <span class="wordmark__text">PORTFOLIO <span> / SYSTEM 01</span></span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-haspopup="dialog"
+        aria-controls="site-menu"
+        data-menu-open
+      >
+        <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+    </header>
+
+    <dialog class="menu-dialog" id="site-menu" aria-labelledby="menu-heading">
+      <div class="menu-dialog__header">
+        <p class="eyebrow">Navigation / Preview</p>
+        <button class="icon-button" type="button" aria-label="Close navigation" data-menu-close>
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <h2 class="menu-dialog__title" id="menu-heading">Design system</h2>
+      <nav class="menu-links" aria-label="Design system sections">
+        <a href="#palette">01 <span>Palette</span></a>
+        <a href="#type">02 <span>Typography</span></a>
+        <a href="#components">03 <span>Components</span></a>
+        <a href="#layout">04 <span>Layout</span></a>
+      </nav>
+      <p class="menu-dialog__note">Preview navigation only. Portfolio pages will be added next.</p>
+    </dialog>
+
+    <main id="main-content">
+      <section class="intro section-wrap" aria-labelledby="intro-title">
+        <div class="intro__copy">
+          <p class="eyebrow"><span class="eyebrow__rule"></span> Visual foundation / 01</p>
+          <h1 id="intro-title">A system for <em>clear direction.</em></h1>
+          <p class="intro__summary">
+            A restrained visual language for a personal portfolio: considered typography,
+            purposeful color, and a little engineering precision.
+          </p>
+          <a class="text-link text-link--light" href="#palette">
+            Explore the foundations <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <aside class="flight-note" aria-label="Design principle">
+          <span class="flight-note__index">FIELD NOTE / 001</span>
+          <span class="flight-note__crosshair" aria-hidden="true"></span>
+          <p>Structure first.<br>Detail with intent.</p>
+          <span class="flight-note__coordinates">NAV / 01 — 04</span>
+        </aside>
+        <span class="intro__grid-mark" aria-hidden="true"></span>
+      </section>
+
+      <section class="section section--pearl" id="palette" aria-labelledby="palette-title">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <p class="eyebrow eyebrow--dark">01 / Color</p>
+            <h2 id="palette-title">A cool foundation.<br><em>A measured signal.</em></h2>
+            <p class="section-heading__aside">
+              Navy anchors the system. Pearl gives it room to breathe; burgundy brings
+              emphasis. Olive and chocolate stay close to the details.
+            </p>
+          </div>
+
+          <div class="swatches" aria-label="Palette color samples">
+            <article class="swatch swatch--navy">
+              <span class="swatch__code">#172B3B</span>
+              <h3>Mystic Navy</h3>
+              <p>Structural / dominant</p>
+            </article>
+            <article class="swatch swatch--pearl">
+              <span class="swatch__code">#F2EEE6</span>
+              <h3>Mother of Pearl</h3>
+              <p>Primary light surface</p>
+            </article>
+            <article class="swatch swatch--burgundy">
+              <span class="swatch__code">#762F40</span>
+              <h3>Burgundy Red</h3>
+              <p>Secondary / emphasis</p>
+            </article>
+            <article class="swatch swatch--chocolate">
+              <span class="swatch__code">#76543D</span>
+              <h3>Chocolate Cremoso</h3>
+              <p>Restrained warm accent</p>
+            </article>
+            <article class="swatch swatch--olive">
+              <span class="swatch__code">#666B45</span>
+              <h3>Olive</h3>
+              <p>Technical accent</p>
+            </article>
+          </div>
+
+          <div class="contrast-panel">
+            <div>
+              <p class="eyebrow eyebrow--dark">Contrast check</p>
+              <h3>Text pairings on Mother of Pearl</h3>
+            </div>
+            <ul class="contrast-list">
+              <li><span class="contrast-chip contrast-chip--navy"></span><span>Navy</span><strong>12.56:1 · AAA</strong></li>
+              <li><span class="contrast-chip contrast-chip--burgundy"></span><span>Burgundy</span><strong>8.06:1 · AAA</strong></li>
+              <li><span class="contrast-chip contrast-chip--chocolate"></span><span>Chocolate</span><strong>5.84:1 · AA</strong></li>
+              <li><span class="contrast-chip contrast-chip--olive"></span><span>Olive</span><strong>4.83:1 · AA</strong></li>
+            </ul>
+            <p class="contrast-panel__note">
+              Ratios use WCAG relative luminance. These colors meet AA for normal text on
+              pearl; navy, burgundy, and chocolate also meet AAA. Avoid navy text on the
+              darker accent colors.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--burgundy" id="type" aria-labelledby="type-title">
+        <div class="section-wrap type-layout">
+          <div>
+            <p class="eyebrow eyebrow--light">02 / Typography</p>
+            <h2 id="type-title">Expressive at<br><em>the right altitude.</em></h2>
+            <p class="type-layout__description">
+              A classic serif brings character to display headings. A system sans-serif
+              keeps paragraphs, labels, and controls direct and familiar.
+            </p>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">Display / Georgia with system fallbacks</p>
+            <p class="type-sample__display">Measured<br><em>perspective.</em></p>
+            <hr>
+            <p class="type-sample__label">Body / system sans-serif</p>
+            <p class="type-sample__body">
+              Body copy is set for comfortable reading, with a moderate line length and
+              generous line spacing. Keep paragraphs concise and let images carry their
+              share of the story.
+            </p>
+            <p class="type-sample__caption">CAPTION / 12–14 PX / LETTER-SPACED LABELS USED SPARINGLY</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--pearl" id="components" aria-labelledby="components-title">
+        <div class="section-wrap">
+          <div class="section-heading section-heading--compact">
+            <p class="eyebrow eyebrow--dark">03 / Reusable elements</p>
+            <h2 id="components-title">A consistent interface,<br><em>not a repeated layout.</em></h2>
+          </div>
+
+          <div class="component-grid">
+            <div class="component-card">
+              <p class="eyebrow eyebrow--dark">Actions and links</p>
+              <div class="button-row">
+                <a class="button button--primary" href="#layout">Primary action <span aria-hidden="true">↗</span></a>
+                <a class="button button--outline" href="#layout">Secondary action</a>
+              </div>
+              <p class="component-card__caption">
+                Clear focus states and generous click targets support mouse, touch, and keyboard use.
+              </p>
+              <a class="text-link text-link--dark" href="#layout">Inline text link <span aria-hidden="true">→</span></a>
+            </div>
+
+            <figure class="image-placeholder">
+              <div class="image-placeholder__graphic" aria-hidden="true">
+                <span class="image-placeholder__horizon"></span>
+                <span class="image-placeholder__marker"></span>
+                <span class="image-placeholder__label">IMAGE AREA / 16:10</span>
+              </div>
+              <figcaption>
+                <span>Figure 01</span>
+                <span>Captions add context; alternative text describes meaningful images.</span>
+              </figcaption>
+            </figure>
+
+            <div class="note-card">
+              <p class="eyebrow eyebrow--dark">Technical note / 01</p>
+              <p>Use fine rules, coordinates, and grid marks as quiet wayfinding—not as decoration on every surface.</p>
+              <span class="note-card__stamp" aria-hidden="true">N<br>01</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--navy" id="layout" aria-labelledby="layout-title">
+        <div class="section-wrap layout-demo">
+          <div class="layout-demo__heading">
+            <p class="eyebrow eyebrow--light">04 / Responsive layout</p>
+            <h2 id="layout-title">Space to focus.<br><em>Room to adapt.</em></h2>
+          </div>
+          <div class="layout-demo__body">
+            <p class="layout-demo__lead">A flexible frame for different kinds of stories.</p>
+            <p>
+              Wide screens use a restrained content width and editorial columns. At smaller
+              sizes, columns stack, gutters tighten, and controls remain easy to reach.
+              The reading measure stays comfortable instead of stretching edge to edge.
+            </p>
+            <div class="layout-stats" aria-label="Layout principles">
+              <p><strong>72rem</strong><span>Maximum content width</span></p>
+              <p><strong>65ch</strong><span>Comfortable text measure</span></p>
+              <p><strong>1 → 2</strong><span>Columns, narrow to wide</span></p>
+            </div>
+          </div>
+          <div class="layout-demo__coordinates" aria-hidden="true">GRID / 12 COL<br>GUTTER / FLUID</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark wordmark--footer" href="#top">
+        <span class="wordmark__mark" aria-hidden="true"></span>
+        <span class="wordmark__text">PORTFOLIO <span> / FOUNDATION PREVIEW</span></span>
+      </a>
+      <p>Design system specimen <span aria-hidden="true">·</span> Portfolio pages not yet built</p>
+      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
